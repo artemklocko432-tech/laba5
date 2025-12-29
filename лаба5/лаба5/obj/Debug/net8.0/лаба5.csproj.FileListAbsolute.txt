@@ -1,0 +1,14 @@
+D:\projects\лаба5\лаба5\bin\Debug\net8.0\лаба5.exe
+D:\projects\лаба5\лаба5\bin\Debug\net8.0\лаба5.deps.json
+D:\projects\лаба5\лаба5\bin\Debug\net8.0\лаба5.runtimeconfig.json
+D:\projects\лаба5\лаба5\bin\Debug\net8.0\лаба5.dll
+D:\projects\лаба5\лаба5\bin\Debug\net8.0\лаба5.pdb
+D:\projects\лаба5\лаба5\obj\Debug\net8.0\лаба5.GeneratedMSBuildEditorConfig.editorconfig
+D:\projects\лаба5\лаба5\obj\Debug\net8.0\лаба5.AssemblyInfoInputs.cache
+D:\projects\лаба5\лаба5\obj\Debug\net8.0\лаба5.AssemblyInfo.cs
+D:\projects\лаба5\лаба5\obj\Debug\net8.0\лаба5.csproj.CoreCompileInputs.cache
+D:\projects\лаба5\лаба5\obj\Debug\net8.0\лаба5.dll
+D:\projects\лаба5\лаба5\obj\Debug\net8.0\refint\лаба5.dll
+D:\projects\лаба5\лаба5\obj\Debug\net8.0\лаба5.pdb
+D:\projects\лаба5\лаба5\obj\Debug\net8.0\лаба5.genruntimeconfig.cache
+D:\projects\лаба5\лаба5\obj\Debug\net8.0\ref\лаба5.dll
